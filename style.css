@@ -65,8 +65,87 @@ img#headshot {
     border: 1px solid #222222;
 }
 
+#research-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 4px 0 14px 0;
+}
+
 #research-table td {
     font-size: 13.5px;
+    padding: 10px 12px;
+    vertical-align: top;
+    border-bottom: 1px solid #ececec;
+}
+
+#research-table tr:last-child td {
+    border-bottom: none;
+}
+
+#research-table .rt-label {
+    width: 225px;
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+#research-table .rt-item {
+    margin-bottom: 4px;
+}
+
+#research-table .rt-item:last-child {
+    margin-bottom: 0;
+}
+
+#research-table .rt-desc {
+    color: #444;
+}
+
+#research-table .rt-logo {
+    height: 13px;
+    width: auto;
+    margin-left: 4px;
+    vertical-align: -2px;
+}
+
+#research-table .rt-logo-amazon {
+    height: 14px;
+    vertical-align: -6px;
+}
+
+#research-table .rt-logo-acm {
+    height: 17px;
+    vertical-align: -4px;
+}
+
+#research-table .rt-logo-ijcai {
+    height: 16px;
+    vertical-align: -3px;
+}
+
+#research-table .rt-logo-neurips {
+    height: 19px;
+    vertical-align: -5px;
+}
+
+#research-table .rt-name {
+    color: #D2691E;
+}
+
+#research-table .rt-venue {
+    color: #999;
+    font-size: 0.85em;
+}
+
+@media (max-width: 640px) {
+    #research-table td {
+        display: block;
+        border-bottom: none;
+        padding: 4px 10px;
+    }
+    #research-table .rt-label {
+        width: auto;
+        padding-top: 10px;
+    }
 }
 
 #publist > li,
@@ -121,4 +200,64 @@ pre.bib {
     max-width: 650px;
     overflow: auto;
     line-height: normal;
+}
+
+.paper-note {
+    margin: 6px 0 6px 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #444;
+}
+
+.paper-tag {
+    display: inline-block;
+    margin-right: 4px;
+    padding: 0 7px;
+    border: 1px solid #D2691E;
+    border-radius: 9px;
+    color: #D2691E;
+    font-size: 0.82em;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+#awardgrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px 40px;
+    margin: 18px 0 30px 0;
+}
+
+#awardgrid .award-cell {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+#awardgrid .award-img {
+    flex: 0 0 190px;
+    text-align: center;
+}
+
+#awardgrid .award-img img {
+    max-width: 190px;
+    max-height: 110px;
+}
+
+@media (max-width: 760px) {
+    #awardgrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.exp-logo {
+    height: 20px;
+    width: auto;
+    margin-right: 6px;
+    vertical-align: -4px;
+}
+
+.exp-logo-amazon {
+    height: 17px;
+    vertical-align: -7px;
 }

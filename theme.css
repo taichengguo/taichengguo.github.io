@@ -1,0 +1,97 @@
+/* Visual theme for index.html (loaded after style.css). */
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;500;600;700&display=swap');
+
+/* Theme: Sage Paper colors + Crimson Pro type */
+:root {
+    --bg: #f7f6f2;
+    --ink: #202e2b;
+    --muted: #626962;
+    --accent: #24584b;
+    --accent2: #98613b;
+    --link: #24584b;
+    --rule: #d6d9d0;
+    --head-font: 'Crimson Pro', Georgia, serif;
+    --body-font: 'Crimson Pro', Georgia, serif;
+    --fs: 18.5px;
+    --title-font: 'Crimson Pro', Georgia, serif;
+    --pp-bg: #eaf0e9;
+    --pp-ink: #202e2b;
+    --pp-bar: #24584b;
+    --pp-label: #24584b;
+    --radius: 2px;
+    --thumb: 220px;
+    --pub-gap: 34px;
+    --sec-gap: 58px;
+    --exp-gap: 16px;
+    --award-img: 170px;
+    --cite-gap: 90px;
+}
+
+font[color="#B22222"] { font-size: 27px !important; }
+font[size="6px"] { font-size: 46px !important; }
+#research-table td { font-size: 15.5px; }
+.paper-note { font-size: 16px; }
+/* Larger type sizes */
+:root { --fs: 20px; }
+#research-table td { font-size: 16.5px; }
+#research-table .rt-label { width: 232px; }
+#research-table .rt-logo { height: 15px; }
+#research-table .rt-logo-amazon { height: 16px; }
+#research-table .rt-logo-acm, #research-table .rt-logo-ijcai { height: 19px; }
+#research-table .rt-logo-neurips { height: 21px; }
+.paper-note { font-size: 17.5px; }
+div:has(> heading#publication) > span { font-size: 16.5px !important; }
+heading#service + span { font-size: 15px !important; }
+p[style*="font-size: 16px"] { font-size: 18px !important; }
+
+/* ---- Shared rules driven by the variables above ---- */
+body { background: var(--bg) !important; color: var(--ink); margin: 0; padding: 28px 0 60px; }
+body, td, th { font-family: var(--body-font); font-size: var(--fs, 16.5px); line-height: 1.62; }
+body > table { background: var(--surface, transparent); box-shadow: var(--shadow, none); border-radius: var(--card-radius, 0); }
+a { color: var(--link); }
+a:hover, a:focus { color: var(--accent2); text-decoration: underline; }
+
+font[size="6px"] { font-family: var(--head-font); font-size: 40px; font-weight: var(--name-weight, 600); color: var(--name, var(--ink)); letter-spacing: -0.01em; }
+
+heading { font-family: var(--head-font); }
+font[color="#B22222"] { color: var(--accent) !important; font-family: var(--head-font); font-size: 23px; font-weight: var(--head-weight, 600); letter-spacing: var(--head-spacing, 0); }
+
+[style*="#D2691E"], #research-table .rt-name { color: var(--accent2) !important; }
+.paper-tag { color: var(--tag, var(--accent)); border-color: var(--tag, var(--accent)); background: var(--tag-bg, transparent); }
+font[color="#585251"], [style*="#585251"], [style*="#888"], #research-table .rt-venue { color: var(--muted) !important; }
+
+td[align="right"] > p { white-space: nowrap; font-size: 0.95em; }
+
+hr { border: 0; border-top: 1px solid var(--rule); }
+#research-table td { border-bottom-color: var(--rule); }
+#research-table .rt-label { color: var(--ink); font-family: var(--label-font, var(--body-font)); }
+#research-table .rt-desc, .paper-note { color: var(--ink-soft, var(--ink)); }
+
+.personal-principles { background: var(--pp-bg); color: var(--pp-ink); border-left: 4px solid var(--pp-bar); border-radius: var(--radius, 4px); }
+.personal-principles .principles-label { color: var(--pp-label); }
+
+img#headshot { border: 1px solid var(--rule); border-radius: var(--radius, 4px); }
+#publist img[width="300px"] { border: 1px solid var(--rule); border-radius: var(--radius, 4px); background: #fff; }
+#publist a b { font-family: var(--title-font, var(--body-font)); color: var(--link); }
+#awardgrid .award-img img { border-radius: var(--radius, 4px); }
+
+#publist { list-style: none; padding-left: 0; margin: 0; }
+#publist > li { margin-bottom: var(--pub-gap) !important; }
+#publist td:first-child { width: 1% !important; padding: 4px 26px 4px 0 !important; vertical-align: var(--pub-valign, top) !important; }
+#publist td:last-child { width: auto !important; padding: 0 !important; vertical-align: var(--pub-valign, top) !important; }
+#publist img[width="300px"] { display: block; width: var(--thumb) !important; height: auto !important; }
+.paper-note { margin: 7px 0 7px 0; }
+
+heading#awards, heading#service, heading#MISC { display: block; margin-top: var(--sec-gap); margin-bottom: 14px; }
+div:has(> heading#publication) { margin-top: var(--sec-gap) !important; margin-bottom: 20px; column-gap: var(--cite-gap, 120px) !important; row-gap: 2px; }
+heading#service { margin-bottom: 2px; }
+heading#service + span { display: block; margin-bottom: 16px; }
+div[style*="margin-bottom:12px"] { margin-bottom: var(--exp-gap) !important; }
+
+.personal-principles { margin: var(--pp-gap, 24px) 0; }
+#research-table { margin: 10px 0 0 0; }
+img#headshot { width: var(--headshot, 150px); height: auto; }
+#awardgrid { gap: var(--award-row, 28px) 44px; margin: 6px 0 0 0; }
+#awardgrid .award-img { flex-basis: var(--award-img); }
+#awardgrid .award-img img { max-width: var(--award-img); max-height: calc(var(--award-img) * 0.58); }
+div:has(> heading#publication) > span { font-size: 14px !important; }
