@@ -39,6 +39,7 @@ font[size="6px"] { font-size: 46px !important; }
 #research-table .rt-logo-amazon { height: 16px; }
 #research-table .rt-logo-acm, #research-table .rt-logo-ijcai { height: 19px; }
 #research-table .rt-logo-neurips { height: 21px; }
+#research-table .rt-logo-iclr { height: 21px; vertical-align: -5px; }
 .paper-note { font-size: 17.5px; }
 div:has(> heading#publication) > span { font-size: 16.5px !important; }
 heading#service + span { font-size: 15px !important; }
