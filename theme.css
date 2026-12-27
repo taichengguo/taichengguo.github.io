@@ -67,6 +67,14 @@ hr { border: 0; border-top: 1px solid var(--rule); }
 #research-table td { border-bottom-color: var(--rule); }
 #research-table .rt-label { color: var(--ink); font-family: var(--label-font, var(--body-font)); }
 #research-table .rt-desc, .paper-note { color: var(--ink-soft, var(--ink)); }
+#research-table .rt-topics {
+    margin: 3px 0 6px;
+    padding-left: 2em;
+    font-size: 0.95em;
+    line-height: 1.45;
+}
+#research-table .rt-topics li { color: var(--muted); }
+#research-table .rt-topics li::marker { content: "–\00a0\00a0"; color: var(--accent2); }
 
 .personal-principles { background: var(--pp-bg); color: var(--pp-ink); border-left: 4px solid var(--pp-bar); border-radius: var(--radius, 4px); }
 .personal-principles .principles-label { color: var(--pp-label); }
